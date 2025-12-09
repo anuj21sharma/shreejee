@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shree Jee Sudh Masale</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    header {
+      background-color: #FDD5E4;
+      color: #A70B47;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 26px;
+      font-weight: bold;
+      gap: 10px;
+    }
+
+    .logo img {
+      height: 70px;
+      width: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      background-color: #A70B47;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      transition: background-color 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #8C093B;
+    }
+
+    nav ul li.cart a {
+      padding: 8px;
+      position: relative;
+      font-size: 22px;
+    }
+
+    .cart-count {
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      background-color: red;
+      color: white;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 50%;
+    }
+
+    .hero {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .bg-video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .video-overlay {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 40px;
+      border-radius: 10px;
+      color: white;
+      z-index: 1;
+    }
+
+    .video-overlay h1 {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .video-overlay p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background-color: #FDD5E4;
+      padding: 12px 25px;
+      border: none;
+      color: #A70B47;
+      font-weight: bold;
+      border-radius: 5px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #FBB8D0;
+    }
+
+    @media (max-width: 768px) {
+      .video-overlay h1 {
+        font-size: 32px;
+      }
+
+      .video-overlay p {
+        font-size: 16px;
+        color: #FDD5E4;
+      }
+
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .logo {
+        justify-content: center;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo" />
+      Shree Jee Sudh Masale
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="#">About Us</a></li>
+        <li class="cart">
+          <a href="cart.html">
+            🛒
+            <span class="cart-count">3</span> <!-- Change 3 to your actual cart count -->
+          </a>
+        </li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Background Video -->
+  <section class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="homepagebg.mp4" type="video/mp4" />
+      Your browser does not support HTML5 video.
+    </video>
+    <div class="video-overlay">
+      <h1>Pure Spices & Premium Dry Fruits</h1>
+      <p>Experience the rich aroma and flavor of purity with Shree Jee Sudh Masale</p>
+      <a href="products.html" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+</body>
+</html>
